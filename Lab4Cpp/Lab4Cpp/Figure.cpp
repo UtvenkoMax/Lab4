@@ -16,4 +16,4 @@ double Figure::getY2() const { return y2; }
 
 double Figure::sideLength() const {
     return sqrt(pow(x2 - x1, 2) + pow(y2 - y1, 2));
-}
+} // code for labs
